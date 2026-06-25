@@ -1,0 +1,5 @@
+Run a bounded active web scan against a single target through the optional nuclei adapter. Use this when you want template-driven vulnerability probing with structured, provenance-backed results instead of an opaque bash wrapper around nuclei's raw output.
+
+Findings are parsed from nuclei's JSON Lines output and recorded as candidate facts linked to the target. They still need verification, evidence review and (where applicable) replay before they can be promoted to a reportable finding — this tool only establishes the candidate signal.
+
+This adapter is scoped to a single authorized target per call. Respect the active operation's scope before running it.

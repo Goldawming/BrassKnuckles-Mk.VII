@@ -1,0 +1,10 @@
+Inspect the local Kali/Linux security tool surface without running scanners or touching targets.
+
+Use this before reaching for bash when the operator asks what security tooling is available, how to use a Kali tool, or what local capability exists for a workflow.
+
+Actions:
+- `summary`: show installed/missing counts by category.
+- `list`: list known Kali/security tools, optionally filtered by category and missing/present state.
+- `card`: show one or more tool cards with category, risk, safe defaults, evidence to capture, and what to avoid.
+
+This tool is read-only. It only checks command presence on PATH through the local environment and returns static guidance cards. It does not execute nmap, nuclei, sqlmap, Metasploit, or any other assessment tool.
